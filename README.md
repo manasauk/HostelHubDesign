@@ -23,3 +23,4 @@ H2 file database is stored in `./data/hosteldb`. H2 console: http://localhost:80
 Dashboard summary, room occupants search, add student/fees, pending fees, student details, update, delete, and reports.
 
 Note: This is a newly packaged project based on the screenshot and the H2 version's feature set. Existing MySQL records are not automatically imported. On the first run, three sample students are inserted so the dashboard initially displays 3 students, 3 occupied rooms, and ₹63,300.20 pending fees. You can delete these demo records and add your own.
+# HostelHubDesign
