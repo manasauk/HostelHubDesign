@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>HostelHub - Hostel Management System</title><link rel="stylesheet" href="style.css"></head>
+<body><aside class="sidebar"><div class="brand"><h2>HostelHub</h2><span>MANAGEMENT SYSTEM</span></div>
+<nav id="nav">
+<a class="active" data-page="dashboard">Dashboard</a><a data-page="rooms">Room Occupants</a><a data-page="fees">Add Fees</a><a data-page="pending">Pending Fees</a><a data-page="students">Student Details</a><a data-page="update">Update Student</a><a data-page="delete">Delete Student</a><a data-page="reports">Reports</a>
+</nav><div class="side-bottom">Hostel Administration</div></aside>
+<main class="main"><header class="topbar"><strong id="pageTitle">Dashboard Overview</strong><span>● Admin</span></header>
+<section id="dashboard" class="page">
+<div class="welcome"><h1>Welcome back!</h1><p>Manage hostel students, rooms and fee records in one place.</p></div>
+<div class="stats"><article><small>Total Students</small><strong id="totalStudents">0</strong></article><article><small>Occupied Rooms</small><strong id="occupiedRooms">0</strong></article><article><small>Total Pending Fees</small><strong id="pendingTotal">₹0.00</strong></article></div>
+<div class="quick"><h3>Quick access</h3><div class="quick-grid">
+<button data-go="rooms"><i>▤</i><b>Room Occupants</b><small>View students by room</small></button><button data-go="fees"><i>＋</i><b>Add Fees</b><small>Record fee payments</small></button><button data-go="pending"><i>◷</i><b>Pending Fees</b><small>Track unpaid balances</small></button><button data-go="students"><i>♙</i><b>Student Details</b><small>Manage student records</small></button><button data-go="update"><i>✎</i><b>Update Student</b><small>Find by ID and edit details</small></button><button data-go="delete"><i>⌫</i><b>Delete Student</b><small>Delete using student ID</small></button><button data-go="reports"><i>▥</i><b>Reports</b><small>Fees and room reports</small></button>
+</div></div></section>
+<section id="contentPage" class="page hidden"><div id="content"></div></section>
+</main><script src="app.js"></script></body></html>
