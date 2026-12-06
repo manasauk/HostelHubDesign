@@ -34,10 +34,9 @@ Dashboard summary, room occupants search, add student/fees, pending fees, studen
 Note: This is a newly packaged project based on the screenshot and the H2 version's feature set. Existing MySQL records are not automatically imported. On the first run, three sample students are inserted so the dashboard initially displays 3 students, 3 occupied rooms, and ₹63,300.20 pending fees. You can delete these demo records and add your own.
 # HostelHubDesign
 
-<h2>📸 Dashboard</h2>
 
-<img src="https://github.com/user-attachments/assets/2d621a73-8fd8-4583-b08d-e73aa00f79a7" width="947" alt="HostelHub Dashboard">
 
+![HostelHub Dashboard](https://github.com/user-attachments/assets/2d621a73-8fd8-4583-b08d-e73aa00f79a7)
 
 
 
