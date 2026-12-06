@@ -1,3 +1,12 @@
+
+
+**HostelHub – Hostel Management System**
+
+[Click Here to Open HostelHub Dashboard](https://hostelhubdesign.onrender.com)
+
+
+
+
 # HostelHub – Hostel Management System
 
 Spring Boot + H2 database + HTML/CSS/JavaScript dashboard styled to match the supplied HostelHub screenshot.
