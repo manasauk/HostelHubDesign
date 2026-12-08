@@ -41,73 +41,20 @@ Note: This is a newly packaged project based on the screenshot and the H2 versio
 
 
 
-Add student:
+## HostelHub Dashboard
+![Dashboard](screenshots/dashboard.png)
 
+## Add Student
+![Add Student](screenshots/add-student.png)
 
+## Delete Student
+![Delete Student](screenshots/delete.png)
 
+## Update Student
+![Update Student](screenshots/update.png)
 
-
-
-
-
-
-
-
-<img width="959" height="493" alt="add-student" src="https://github.com/user-attachments/assets/c9400c5f-d46c-4a77-a283-85007ed16a0f" />
-
-
-
-
-
-
-
-delete:
-
-
-
-
-
-
-
-
-
-<img width="960" height="471" alt="delete" src="https://github.com/user-attachments/assets/d8d167d4-2756-450a-b6a9-1cf67c76c425" />
-
-
-
-
-
-
-
-
-
-update:
-
-
-
-
-
-
-
-<img width="958" height="509" alt="update" src="https://github.com/user-attachments/assets/b02f1681-08f9-430d-997a-e1283f20181f" />
-
-
-
-
-
-
-
-
-
-reports:
-
-
-
-
-
-
-
-<img width="951" height="481" alt="reports" src="https://github.com/user-attachments/assets/667ed3c7-83d5-44f0-a2a9-a7e4d5272855" />
+## Reports
+![Reports](screenshots/reports.png)
 
 
 
